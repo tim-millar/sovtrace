@@ -1,0 +1,69 @@
+---
+adapters:
+  adapter_set_digest: sha256:0800ba9f9dec4c01c37ecfecf40874a96a56deafab5233ddf69f759ca980bbe4
+  adopted_at: '2026-11-29'
+  command_bindings: []
+  composition_digest: sha256:bd2dac0a737014d02604ef86e2f9f23408ffba83efe3de69ed49372acc6d57c9
+  inputs: []
+  resolutions: []
+  reviewed_files:
+  - approved_command_ids: []
+    approved_content_digest: sha256:dcb19fa45eafc01854a8c3e5886ab82342116415215a80d1a1845eceba4c5cf2
+    approved_mode: '0644'
+    component_id: agent_instructions
+    contribution_ids: []
+    review_state: current
+    source_adapter_provenance: []
+    target_path: AGENTS.md
+  - approved_command_ids: []
+    approved_content_digest: sha256:fc7317099cba605641b5bddb663d57f1726498b0f95be19bff6ab7b6a7ace83c
+    approved_mode: '0644'
+    component_id: review_policy
+    contribution_ids: []
+    review_state: current
+    source_adapter_provenance: []
+    target_path: REVIEW.md
+  selected:
+  - category: ecosystem
+    id: python
+    manifest_digest: sha256:9d8317b81f3b59f87c2c0d7e0d3e8865a9f7252702f4f2d6b27d6a43e2d92011
+    provider_digest: sha256:5081a8fdeb92e2447b6cdd42cdbf65a6e74ccb44bc7572c1d5c41fcd8b3155ac
+    selection_source: explicit
+    version: 1.0.0
+  source:
+    catalogue_digest: sha256:8add03721ebc99e11b61faa9fea634403ad685f2b8143be983bb68ad3b738340
+    revision: 4e60a3e97622194d8218eba72763588507cc9f24
+  updated_at: '2026-11-29'
+components:
+- adopted_revision: 4e60a3e97622194d8218eba72763588507cc9f24
+  adopted_source_digest: sha256:5048f022ba7b394ef963f42be91272cd6c516d7e4997404cd87e547b04699f17
+  id: agent_instructions
+  local_ownership:
+  - SOVTrace safety, verification and permission boundaries
+  - issue scope and repository operating conventions
+  ownership: specialised
+  source_path: baseline/AGENTS.md
+  status: active
+  target_path: AGENTS.md
+  update_policy: manual_merge
+- adopted_revision: 4e60a3e97622194d8218eba72763588507cc9f24
+  adopted_source_digest: sha256:d9e419c92b7ba13c9bce89faef276d23d08674de5996598f7ace1e5f2c7e3235
+  id: review_policy
+  local_ownership:
+  - SOVTrace domain, execution and source-evidence review
+  - independent technical review and owner acceptance
+  ownership: specialised
+  source_path: baseline/REVIEW.md
+  status: active
+  target_path: REVIEW.md
+  update_policy: manual_merge
+framework:
+  adopted_at: '2026-11-29'
+  revision: 4e60a3e97622194d8218eba72763588507cc9f24
+  source: https://github.com/tim-millar/agentic-developer-setup
+  updated_at: '2026-11-29'
+  version: 0.1.0
+schema_version: 2
+scope:
+  path: "."
+  type: repository
